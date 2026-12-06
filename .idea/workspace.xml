@@ -4,13 +4,27 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="1ba493fb-7a27-48e7-8e4b-516a76ee7e20" name="Changes" comment="переписал синтаксис switch, а также подправил Task3 из practice3">
-      <change afterPath="$PROJECT_DIR$/src/practice4/ProgramDescription.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice4/Task2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice4/Task3.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice4/Task4.java" afterDir="false" />
+    <list default="true" id="1ba493fb-7a27-48e7-8e4b-516a76ee7e20" name="Changes" comment="выполнил 4 практическую работу">
+      <change afterPath="$PROJECT_DIR$/src/practice4/InputUtils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice4/task1/Task1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice4/task1/Vector2D.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice4/task2/Task2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice4/task2/buildings/Building.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice4/task2/buildings/House.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice4/task2/buildings/OfficeBuilding.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice4/task2/buildings/SchoolBuilding.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice4/task3/Menu.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice4/task3/Task3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice4/task3/calculators/EnergyCalculator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice4/task3/calculators/KineticEnergy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice4/task3/calculators/PotentialEnergy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice4/task3/calculators/SpringEnergy.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/practice4/Task1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/practice4/Task1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice4/ProgramDescription.md" beforeDir="false" afterPath="$PROJECT_DIR$/src/practice4/task2/ProgramDescription.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice4/Task1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice4/Task2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice4/Task3.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice4/Task4.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/practice4/Task4.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -20,8 +34,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Class" />
         <option value="Markdown File" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -42,61 +56,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0493776304054767" />
-      <entry key="MS500" value="1.5823423046947074" />
-      <entry key="S2" value="2.34126626110172" />
-      <entry key="S5" value="3.188625582035773" />
-      <entry key="S10" value="4.2425819821029025" />
-      <entry key="S30" value="6.096876456723998" />
-      <entry key="S60" value="6.926539427730297" />
-      <entry key="M2" value="7.5016537632042" />
-      <entry key="M5" value="8.163588269067613" />
-      <entry key="M10" value="9.38445222666856" />
-      <entry key="M15" value="11.195711373461535" />
-      <entry key="M30" value="16.122689949437632" />
-      <entry key="H1" value="21.28904740199683" />
-      <entry key="H2" value="25.076994689520625" />
-      <entry key="H4" value="27.377202191758073" />
-      <entry key="D1" value="29.538598221257406" />
-      <entry key="W1" value="29.933465146858907" />
+      <entry key="MS100" value="1.000000004048403" />
+      <entry key="MS500" value="1.0209631597637854" />
+      <entry key="S2" value="1.3805563146914481" />
+      <entry key="S5" value="1.701532686926056" />
+      <entry key="S10" value="2.055241554221267" />
+      <entry key="S30" value="3.5900551835457715" />
+      <entry key="S60" value="5.004281779828297" />
+      <entry key="M2" value="6.209908168709117" />
+      <entry key="M5" value="7.19851236427867" />
+      <entry key="M10" value="7.791740422699328" />
+      <entry key="M15" value="8.756541511705235" />
+      <entry key="M30" value="14.219947398717355" />
+      <entry key="H1" value="26.74994752506273" />
+      <entry key="H2" value="43.0244190336527" />
+      <entry key="H4" value="57.064176417269216" />
+      <entry key="D1" value="73.88796632856057" />
+      <entry key="W1" value="77.39495822972039" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="7.692587456992416E-305" />
-      <entry key="S10" value="8.770739682029333E-153" />
-      <entry key="S30" value="2.0622694442619105E-51" />
-      <entry key="S60" value="4.541221690538693E-26" />
-      <entry key="M2" value="2.131014239872342E-13" />
-      <entry key="M5" value="8.539541249772978E-6" />
-      <entry key="M10" value="0.0029222493476383877" />
-      <entry key="M15" value="0.020439872396939975" />
-      <entry key="M30" value="0.14296808174183484" />
-      <entry key="H1" value="0.3781112028779822" />
-      <entry key="H2" value="0.6149074750545662" />
-      <entry key="H4" value="0.7841603630983695" />
-      <entry key="D1" value="0.9602864799113465" />
-      <entry key="W1" value="0.9942276355632094" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="2.778058720923548E-138" />
+      <entry key="S60" value="1.6667509474794202E-69" />
+      <entry key="M2" value="4.0825861258268894E-35" />
+      <entry key="M5" value="1.7553921105794713E-14" />
+      <entry key="M10" value="1.3249121142851216E-7" />
+      <entry key="M15" value="2.5989108409369136E-5" />
+      <entry key="M30" value="0.005097951393390203" />
+      <entry key="H1" value="0.07139993972959773" />
+      <entry key="H2" value="0.26720767153956826" />
+      <entry key="H4" value="0.5169213397989758" />
+      <entry key="D1" value="0.8958543569736827" />
+      <entry key="W1" value="0.9844117138695211" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.09609166649737189" />
-      <entry key="MS500" value="1.1237783060588957" />
-      <entry key="S2" value="2.197659055994606" />
-      <entry key="S5" value="3.124582105286327" />
-      <entry key="S10" value="4.203714368038816" />
-      <entry key="S30" value="6.078943319334503" />
-      <entry key="S60" value="6.916431451270291" />
-      <entry key="M2" value="7.496239088561129" />
-      <entry key="M5" value="8.161308772515687" />
-      <entry key="M10" value="9.386156923154724" />
-      <entry key="M15" value="11.21525226505945" />
-      <entry key="M30" value="16.265002286844673" />
-      <entry key="H1" value="21.666655079907976" />
-      <entry key="H2" value="25.691565174294478" />
-      <entry key="H4" value="28.16116403536344" />
-      <entry key="D1" value="30.498846447218806" />
-      <entry key="W1" value="30.92768717583732" />
+      <entry key="MS100" value="2.0961070225531103E-4" />
+      <entry key="MS500" value="0.1837736043675552" />
+      <entry key="S2" value="0.6755945130539662" />
+      <entry key="S5" value="1.0786976536995507" />
+      <entry key="S10" value="1.6093852912458317" />
+      <entry key="S30" value="3.363505388988255" />
+      <entry key="S60" value="4.849992823392793" />
+      <entry key="M2" value="6.112005151676997" />
+      <entry key="M5" value="7.1518537933669455" />
+      <entry key="M10" value="7.76670205186337" />
+      <entry key="M15" value="8.73915828331973" />
+      <entry key="M30" value="14.215349833471958" />
+      <entry key="H1" value="26.81574900126822" />
+      <entry key="H2" value="43.28841953187661" />
+      <entry key="H4" value="57.579328287835224" />
+      <entry key="D1" value="74.78349321696614" />
+      <entry key="W1" value="78.37932219528705" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -110,34 +124,41 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.Task1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Task2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Task3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Task4.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Task5.executor&quot;: &quot;Run&quot;,
-    &quot;Application.prac1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.prac2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.prac3.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/New_PC_23/IdeaProjects/untitled/src/Main.java&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;terminal&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Task1.executor": "Run",
+    "Application.Task2.executor": "Run",
+    "Application.Task3.executor": "Run",
+    "Application.Task4.executor": "Run",
+    "Application.Task5.executor": "Run",
+    "Application.prac1.executor": "Run",
+    "Application.prac2.executor": "Run",
+    "Application.prac3.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/New_PC_23/IdeaProjects/untitled/src/Main.java",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "terminal"
   }
-}</component>
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\New_PC_23\IdeaProjects\-\src\practice4\tusk2" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -160,6 +181,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="переписал синтаксис switch, а также подправил Task3 из practice3" />
-    <option name="LAST_COMMIT_MESSAGE" value="переписал синтаксис switch, а также подправил Task3 из practice3" />
+    <MESSAGE value="выполнил 4 практическую работу" />
+    <option name="LAST_COMMIT_MESSAGE" value="выполнил 4 практическую работу" />
   </component>
 </project>

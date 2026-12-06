@@ -1,53 +1,54 @@
 package practice4;
 
+import practice4.task2.buildings.Building;
+import practice4.task2.buildings.House;
+import practice4.task2.buildings.OfficeBuilding;
+import practice4.task2.buildings.SchoolBuilding;
+
 public class Task4 {
 
     public static void main(String[] args) {
 
-        // Создаём массив родительского типа Building
-        Task2.Building[] buildings = {
+        // Создание массива родительского типа
+        Building[] buildings = {
+                new House("ул. Ленина, 10", 120, 2, 4),
+                new House("ул. Мира, 15", 85, 1, 3),
 
-                // Два жилых дома
-                new Task2.House("ул. Ленина, 10", 120, 2, 4),
-                new Task2.House("ул. Гагарина, 25", 85, 1, 3),
+                new OfficeBuilding("ул. Центральная, 20", 300, 5, 12),
+                new OfficeBuilding("ул. Гагарина, 8", 180, 3, 8),
 
-                // Два офисных здания
-                new Task2.OfficeBuilding("ул. Мира, 15", 300, 5, 20),
-                new Task2.OfficeBuilding("ул. Центральная, 8", 180, 3, 12),
-
-                // Две школы
-                new Task2.SchoolBuilding("ул. Школьная, 1", 1000, 3, 800),
-                new Task2.SchoolBuilding("ул. Молодёжная, 12", 650, 2, 500)
+                new SchoolBuilding("ул. Школьная, 1", 1000, 3, 500),
+                new SchoolBuilding("ул. Молодёжная, 5", 650, 2, 300)
         };
 
         double totalCost = 0;
 
-        System.out.println("========================================");
-        System.out.println("   УЧЁТ ЗДАНИЙ И РАСЧЁТ ИХ ОБСЛУЖИВАНИЯ");
-        System.out.println("========================================");
+        System.out.println("========== СПИСОК ЗДАНИЙ ==========");
 
-        for (Task2.Building building : buildings) {
+        // Обработка всего массива одним циклом
+        for (Building building : buildings) {
 
             System.out.println("\n" + building.getDescription());
 
-            System.out.println("Информация об объекте:");
+            // Вывод объекта через toString()
             System.out.println(building.toString());
 
-            double cost = building.getAnnualCost();
+            // Расчёт годовой стоимости обслуживания
+            double annualCost = building.getAnnualCost();
 
             System.out.printf(
                     "Годовая стоимость обслуживания: %.2f руб.%n",
-                    cost
+                    annualCost
             );
 
-            totalCost += cost;
+            totalCost += annualCost;
         }
 
-        System.out.println("\n========================================");
+        System.out.println("\n===================================");
+
         System.out.printf(
-                "ОБЩАЯ СТОИМОСТЬ ОБСЛУЖИВАНИЯ: %.2f руб.%n",
+                "Общая стоимость обслуживания всех зданий: %.2f руб.%n",
                 totalCost
         );
-        System.out.println("========================================");
     }
 }
