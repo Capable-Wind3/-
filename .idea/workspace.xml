@@ -4,27 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="1ba493fb-7a27-48e7-8e4b-516a76ee7e20" name="Changes" comment="выполнил 4 практическую работу">
-      <change afterPath="$PROJECT_DIR$/src/practice4/InputUtils.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice4/task1/Task1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice4/task1/Vector2D.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice4/task2/Task2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice4/task2/buildings/Building.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice4/task2/buildings/House.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice4/task2/buildings/OfficeBuilding.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice4/task2/buildings/SchoolBuilding.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice4/task3/Menu.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice4/task3/Task3.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice4/task3/calculators/EnergyCalculator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice4/task3/calculators/KineticEnergy.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice4/task3/calculators/PotentialEnergy.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice4/task3/calculators/SpringEnergy.java" afterDir="false" />
+    <list default="true" id="1ba493fb-7a27-48e7-8e4b-516a76ee7e20" name="Changes" comment="переделал 4 практическую работу">
+      <change afterPath="$PROJECT_DIR$/src/practice5/InputUtils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice5/MainTask.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice5/Menu.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice5/calculators/EnergyCalculator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice5/calculators/KineticEnergy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice5/calculators/PotentialEnergy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice5/calculators/SpringEnergy.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/practice4/ProgramDescription.md" beforeDir="false" afterPath="$PROJECT_DIR$/src/practice4/task2/ProgramDescription.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/practice4/Task1.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/practice4/Task2.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/practice4/Task3.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/practice4/Task4.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/practice4/Task4.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice4/InputUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/practice4/InputUtils.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -56,23 +45,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000000004048403" />
-      <entry key="MS500" value="1.0209631597637854" />
-      <entry key="S2" value="1.3805563146914481" />
-      <entry key="S5" value="1.701532686926056" />
-      <entry key="S10" value="2.055241554221267" />
-      <entry key="S30" value="3.5900551835457715" />
-      <entry key="S60" value="5.004281779828297" />
-      <entry key="M2" value="6.209908168709117" />
-      <entry key="M5" value="7.19851236427867" />
-      <entry key="M10" value="7.791740422699328" />
-      <entry key="M15" value="8.756541511705235" />
-      <entry key="M30" value="14.219947398717355" />
-      <entry key="H1" value="26.74994752506273" />
-      <entry key="H2" value="43.0244190336527" />
-      <entry key="H4" value="57.064176417269216" />
-      <entry key="D1" value="73.88796632856057" />
-      <entry key="W1" value="77.39495822972039" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000000003133" />
+      <entry key="S5" value="1.000017702744324" />
+      <entry key="S10" value="1.0074556568850659" />
+      <entry key="S30" value="1.526349307247422" />
+      <entry key="S60" value="2.851919874970294" />
+      <entry key="M2" value="5.521623838407384" />
+      <entry key="M5" value="11.204785222075078" />
+      <entry key="M10" value="15.485118646134149" />
+      <entry key="M15" value="17.95680114235366" />
+      <entry key="M30" value="24.732963724325522" />
+      <entry key="H1" value="37.850537916165365" />
+      <entry key="H2" value="54.82274026091812" />
+      <entry key="H4" value="69.63671127324712" />
+      <entry key="D1" value="87.58443004236241" />
+      <entry key="W1" value="91.34963495668285" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -80,37 +69,37 @@
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
       <entry key="S10" value="0.0" />
-      <entry key="S30" value="2.778058720923548E-138" />
-      <entry key="S60" value="1.6667509474794202E-69" />
-      <entry key="M2" value="4.0825861258268894E-35" />
-      <entry key="M5" value="1.7553921105794713E-14" />
-      <entry key="M10" value="1.3249121142851216E-7" />
-      <entry key="M15" value="2.5989108409369136E-5" />
-      <entry key="M30" value="0.005097951393390203" />
-      <entry key="H1" value="0.07139993972959773" />
-      <entry key="H2" value="0.26720767153956826" />
-      <entry key="H4" value="0.5169213397989758" />
-      <entry key="D1" value="0.8958543569736827" />
-      <entry key="W1" value="0.9844117138695211" />
+      <entry key="S30" value="5.211688662200425E-143" />
+      <entry key="S60" value="7.219202630623701E-72" />
+      <entry key="M2" value="2.6868573893349272E-36" />
+      <entry key="M5" value="5.91150207518643E-15" />
+      <entry key="M10" value="7.688629315545409E-8" />
+      <entry key="M15" value="1.8081423382651527E-5" />
+      <entry key="M30" value="0.004252225697520241" />
+      <entry key="H1" value="0.0652090921384452" />
+      <entry key="H2" value="0.2553607098565579" />
+      <entry key="H4" value="0.5053322766819452" />
+      <entry key="D1" value="0.8924752333974094" />
+      <entry key="W1" value="0.9838804032073478" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.0961070225531103E-4" />
-      <entry key="MS500" value="0.1837736043675552" />
-      <entry key="S2" value="0.6755945130539662" />
-      <entry key="S5" value="1.0786976536995507" />
-      <entry key="S10" value="1.6093852912458317" />
-      <entry key="S30" value="3.363505388988255" />
-      <entry key="S60" value="4.849992823392793" />
-      <entry key="M2" value="6.112005151676997" />
-      <entry key="M5" value="7.1518537933669455" />
-      <entry key="M10" value="7.76670205186337" />
-      <entry key="M15" value="8.73915828331973" />
-      <entry key="M30" value="14.215349833471958" />
-      <entry key="H1" value="26.81574900126822" />
-      <entry key="H2" value="43.28841953187661" />
-      <entry key="H4" value="57.579328287835224" />
-      <entry key="D1" value="74.78349321696614" />
-      <entry key="W1" value="78.37932219528705" />
+      <entry key="MS100" value="0.9138314502294005" />
+      <entry key="MS500" value="0.9821395952633915" />
+      <entry key="S2" value="0.9955046776709282" />
+      <entry key="S5" value="0.998217097177094" />
+      <entry key="S10" value="1.0065453503230428" />
+      <entry key="S30" value="1.5258205024580396" />
+      <entry key="S60" value="2.8506678478697025" />
+      <entry key="M2" value="5.514504836722983" />
+      <entry key="M5" value="11.188499521601589" />
+      <entry key="M10" value="15.470204952496324" />
+      <entry key="M15" value="17.944424007453385" />
+      <entry key="M30" value="24.728971887339036" />
+      <entry key="H1" value="37.91055124583054" />
+      <entry key="H2" value="55.0749935225602" />
+      <entry key="H4" value="70.14029223353481" />
+      <entry key="D1" value="88.4765754162218" />
+      <entry key="W1" value="92.33346711834977" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -126,6 +115,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.MainTask.executor": "Run",
     "Application.Task1.executor": "Run",
     "Application.Task2.executor": "Run",
     "Application.Task3.executor": "Run",
@@ -182,6 +172,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="переписал синтаксис switch, а также подправил Task3 из practice3" />
     <MESSAGE value="выполнил 4 практическую работу" />
-    <option name="LAST_COMMIT_MESSAGE" value="выполнил 4 практическую работу" />
+    <MESSAGE value="переделал 4 практическую работу" />
+    <option name="LAST_COMMIT_MESSAGE" value="переделал 4 практическую работу" />
   </component>
 </project>
