@@ -4,17 +4,21 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="1ba493fb-7a27-48e7-8e4b-516a76ee7e20" name="Changes" comment="выполнил 5 практическую работу">
-      <change afterPath="$PROJECT_DIR$/src/practice6/InputUtils.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice6/MainTask.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice6/Menu.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice6/calculators/EnergyCalculator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice6/calculators/EnergyResult.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice6/calculators/EnergyType.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice6/calculators/KineticEnergy.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice6/calculators/PotentialEnergy.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice6/calculators/SpringEnergy.java" afterDir="false" />
+    <list default="true" id="1ba493fb-7a27-48e7-8e4b-516a76ee7e20" name="Changes" comment="выполнил 6 практическую работу">
+      <change afterPath="$PROJECT_DIR$/src/practice7/app/InputUtils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice7/app/MainTask.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice7/app/Menu.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice7/exception/EnergyCalculationException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice7/exception/InvalidEnergyParameterException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice7/model/EnergyCalculator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice7/model/EnergyResult.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice7/model/EnergyType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice7/model/KineticEnergy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice7/model/PotentialEnergy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice7/model/SpringEnergy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/practice7/service/EnergyService.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice6/Menu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/practice6/Menu.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -46,61 +50,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.000000000000016" />
-      <entry key="S30" value="1.0000251799623856" />
-      <entry key="S60" value="1.005026542787228" />
-      <entry key="M2" value="1.0750941442955388" />
-      <entry key="M5" value="1.6493957123955065" />
-      <entry key="M10" value="3.7786831185518026" />
-      <entry key="M15" value="6.732030795124348" />
-      <entry key="M30" value="16.05088966362355" />
-      <entry key="H1" value="32.376418496948176" />
-      <entry key="H2" value="54.34210808016523" />
-      <entry key="H4" value="75.06715734964723" />
-      <entry key="D1" value="102.06313107040465" />
-      <entry key="W1" value="107.97127584100475" />
+      <entry key="MS100" value="1.5453551933306848E-279" />
+      <entry key="MS500" value="1.7290424792893095E-56" />
+      <entry key="S2" value="1.1467042960733644E-14" />
+      <entry key="S5" value="2.6575847747153627E-6" />
+      <entry key="S10" value="0.0017286492973901137" />
+      <entry key="S30" value="0.22756197937257855" />
+      <entry key="S60" value="1.1636948073215927" />
+      <entry key="M2" value="3.2433094428682705" />
+      <entry key="M5" value="8.464221683989997" />
+      <entry key="M10" value="16.116927529954197" />
+      <entry key="M15" value="22.528996246393834" />
+      <entry key="M30" value="37.17045663188109" />
+      <entry key="H1" value="58.549107523392614" />
+      <entry key="H2" value="87.64626907323179" />
+      <entry key="H4" value="117.5530470058967" />
+      <entry key="D1" value="160.34112002596393" />
+      <entry key="W1" value="170.2545716439256" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.19463807473344E-156" />
-      <entry key="S5" value="6.056872507070978E-63" />
-      <entry key="S10" value="1.1017671814647763E-31" />
-      <entry key="S30" value="9.364288852136143E-11" />
-      <entry key="S60" value="1.8412109394867398E-5" />
-      <entry key="M2" value="0.009516111920950856" />
-      <entry key="M5" value="0.6850743691395536" />
-      <entry key="M10" value="3.6342841032602284" />
-      <entry key="M15" value="6.534880112298424" />
-      <entry key="M30" value="11.915853259001773" />
-      <entry key="H1" value="16.200450720023316" />
-      <entry key="H2" value="19.03763058491197" />
-      <entry key="H4" value="20.79439584477289" />
-      <entry key="D1" value="22.587232296103398" />
-      <entry key="W1" value="22.939661421982088" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0002735325229966" />
+      <entry key="S2" value="1.1286307486105007" />
+      <entry key="S5" value="1.4617839909767059" />
+      <entry key="S10" value="1.8732919126770278" />
+      <entry key="S30" value="3.306979678201739" />
+      <entry key="S60" value="5.5169726494117555" />
+      <entry key="M2" value="9.305551800328649" />
+      <entry key="M5" value="18.804791881646153" />
+      <entry key="M10" value="31.257994774192753" />
+      <entry key="M15" value="39.58768416241383" />
+      <entry key="M30" value="53.797698993609295" />
+      <entry key="H1" value="67.15833738228078" />
+      <entry key="H2" value="78.01149011366515" />
+      <entry key="H4" value="85.42360608192838" />
+      <entry key="D1" value="93.20784170463666" />
+      <entry key="W1" value="94.7383426893517" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8888426811665702" />
-      <entry key="MS500" value="0.9767085289622274" />
-      <entry key="S2" value="0.9941255712940557" />
-      <entry key="S5" value="0.9976460744242679" />
-      <entry key="S10" value="0.9988223437750579" />
-      <entry key="S30" value="0.9996324644703313" />
-      <entry key="S60" value="1.0048470596471866" />
-      <entry key="M2" value="1.0843557780496431" />
-      <entry key="M5" value="2.3304394916689115" />
-      <entry key="M10" value="7.402141819218825" />
-      <entry key="M15" value="13.253304627086791" />
-      <entry key="M30" value="27.952822367116575" />
-      <entry key="H1" value="48.56619888059039" />
-      <entry key="H2" value="73.37284571369345" />
-      <entry key="H4" value="95.85755361457242" />
-      <entry key="D1" value="124.64959611566564" />
-      <entry key="W1" value="130.91082476322913" />
+      <entry key="MS100" value="0.02033346649128021" />
+      <entry key="MS500" value="0.4588700005374694" />
+      <entry key="S2" value="0.9071512261784554" />
+      <entry key="S5" value="1.3128421066218066" />
+      <entry key="S10" value="1.7528692528639447" />
+      <entry key="S30" value="3.422912928661171" />
+      <entry key="S60" value="6.557393081456337" />
+      <entry key="M2" value="12.425064278160495" />
+      <entry key="M5" value="27.157660516553086" />
+      <entry key="M10" value="47.27550056956682" />
+      <entry key="M15" value="62.029210871881716" />
+      <entry key="M30" value="90.90503926475438" />
+      <entry key="H1" value="125.66609580789685" />
+      <entry key="H2" value="165.63275376532812" />
+      <entry key="H4" value="202.96255258903926" />
+      <entry key="D1" value="253.5463135954178" />
+      <entry key="W1" value="264.99252735197075" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -133,7 +137,7 @@
     "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/New_PC_23/IdeaProjects/-/src/practice6/ca",
+    "last_opened_file_path": "C:/Users/New_PC_23/IdeaProjects/-/src/Practice7/exception",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
@@ -148,6 +152,7 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\New_PC_23\IdeaProjects\-\src\Practice7\exception" />
       <recent name="C:\Users\New_PC_23\IdeaProjects\-\src\practice6\ca" />
       <recent name="C:\Users\New_PC_23\IdeaProjects\-\src\practice6" />
     </key>
@@ -180,6 +185,7 @@
     <MESSAGE value="выполнил 4 практическую работу" />
     <MESSAGE value="переделал 4 практическую работу" />
     <MESSAGE value="выполнил 5 практическую работу" />
-    <option name="LAST_COMMIT_MESSAGE" value="выполнил 5 практическую работу" />
+    <MESSAGE value="выполнил 6 практическую работу" />
+    <option name="LAST_COMMIT_MESSAGE" value="выполнил 6 практическую работу" />
   </component>
 </project>
