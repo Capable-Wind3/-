@@ -1,4 +1,4 @@
-package src.practice1;
+package practice1;
 
 import java.util.Scanner;
 

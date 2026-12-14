@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/Современные Языки Программирования (практики).iml" filepath="$PROJECT_DIR$/Современные Языки Программирования (практики).iml" />
+      <module fileurl="file://$PROJECT_DIR$/energy-calculator.iml" filepath="$PROJECT_DIR$/energy-calculator.iml" />
     </modules>
   </component>
 </project>

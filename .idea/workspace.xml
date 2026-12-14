@@ -4,21 +4,86 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="1ba493fb-7a27-48e7-8e4b-516a76ee7e20" name="Changes" comment="выполнил 6 практическую работу">
-      <change afterPath="$PROJECT_DIR$/src/practice7/app/InputUtils.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice7/app/MainTask.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice7/app/Menu.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice7/exception/EnergyCalculationException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice7/exception/InvalidEnergyParameterException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice7/model/EnergyCalculator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice7/model/EnergyResult.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice7/model/EnergyType.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice7/model/KineticEnergy.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice7/model/PotentialEnergy.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice7/model/SpringEnergy.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/practice7/service/EnergyService.java" afterDir="false" />
+    <list default="true" id="1ba493fb-7a27-48e7-8e4b-516a76ee7e20" name="Changes" comment="выполнил 7 практическую работу">
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/energy-calculator.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/practice8/app/InputUtils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/practice8/app/MainTask.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/practice8/app/Menu.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/practice8/exception/EnergyCalculationException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/practice8/exception/InvalidEnergyParameterException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/practice8/model/EnergyCalculator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/practice8/model/EnergyResult.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/practice8/model/EnergyType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/practice8/model/KineticEnergy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/practice8/model/PotentialEnergy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/practice8/model/SpringEnergy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/practice8/service/EnergyService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/practice8/storage/JsonStorage.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/practice6/Menu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/practice6/Menu.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice1/Task1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice1/Task1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice1/Task2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice1/Task2.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice1/Task3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice1/Task3.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice1/Task4.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice1/Task4.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice2/Task1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice2/Task1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice2/Task2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice2/Task2.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice2/Task3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice2/Task3.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice2/Task4.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice2/Task4.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice2/Task5.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice2/Task5.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice3/Task1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice3/Task1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice3/Task2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice3/Task2.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice3/Task3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice3/Task3.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice3/Task4.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice3/Task4.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice3/Task5.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice3/Task5.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice4/InputUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice4/InputUtils.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice4/Task4.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice4/Task4.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice4/task1/Task1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice4/task1/Task1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice4/task1/Vector2D.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice4/task1/Vector2D.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice4/task2/ProgramDescription.md" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice4/task2/ProgramDescription.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice4/task2/Task2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice4/task2/Task2.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice4/task2/buildings/Building.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice4/task2/buildings/Building.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice4/task2/buildings/House.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice4/task2/buildings/House.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice4/task2/buildings/OfficeBuilding.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice4/task2/buildings/OfficeBuilding.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice4/task2/buildings/SchoolBuilding.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice4/task2/buildings/SchoolBuilding.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice4/task3/Menu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice4/task3/Menu.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice4/task3/Task3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice4/task3/Task3.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice4/task3/calculators/EnergyCalculator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice4/task3/calculators/EnergyCalculator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice4/task3/calculators/KineticEnergy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice4/task3/calculators/KineticEnergy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice4/task3/calculators/PotentialEnergy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice4/task3/calculators/PotentialEnergy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice4/task3/calculators/SpringEnergy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice4/task3/calculators/SpringEnergy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice5/InputUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice5/InputUtils.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice5/MainTask.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice5/MainTask.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice5/Menu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice5/Menu.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice5/calculators/EnergyCalculator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice5/calculators/EnergyCalculator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice5/calculators/KineticEnergy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice5/calculators/KineticEnergy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice5/calculators/PotentialEnergy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice5/calculators/PotentialEnergy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice5/calculators/SpringEnergy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice5/calculators/SpringEnergy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice6/InputUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice6/InputUtils.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice6/MainTask.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice6/MainTask.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice6/Menu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice6/Menu.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice6/calculators/EnergyCalculator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice6/calculators/EnergyCalculator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice6/calculators/EnergyResult.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice6/calculators/EnergyResult.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice6/calculators/EnergyType.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice6/calculators/EnergyType.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice6/calculators/KineticEnergy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice6/calculators/KineticEnergy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice6/calculators/PotentialEnergy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice6/calculators/PotentialEnergy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice6/calculators/SpringEnergy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice6/calculators/SpringEnergy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice7/app/InputUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice7/app/InputUtils.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice7/app/MainTask.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice7/app/MainTask.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice7/app/Menu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice7/app/Menu.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice7/exception/EnergyCalculationException.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice7/exception/EnergyCalculationException.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice7/exception/InvalidEnergyParameterException.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice7/exception/InvalidEnergyParameterException.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice7/model/EnergyCalculator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice7/model/EnergyCalculator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice7/model/EnergyResult.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice7/model/EnergyResult.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice7/model/EnergyType.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice7/model/EnergyType.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice7/model/KineticEnergy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice7/model/KineticEnergy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice7/model/PotentialEnergy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice7/model/PotentialEnergy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice7/model/SpringEnergy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice7/model/SpringEnergy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/practice7/service/EnergyService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/practice7/service/EnergyService.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -50,61 +115,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.5453551933306848E-279" />
-      <entry key="MS500" value="1.7290424792893095E-56" />
-      <entry key="S2" value="1.1467042960733644E-14" />
-      <entry key="S5" value="2.6575847747153627E-6" />
-      <entry key="S10" value="0.0017286492973901137" />
-      <entry key="S30" value="0.22756197937257855" />
-      <entry key="S60" value="1.1636948073215927" />
-      <entry key="M2" value="3.2433094428682705" />
-      <entry key="M5" value="8.464221683989997" />
-      <entry key="M10" value="16.116927529954197" />
-      <entry key="M15" value="22.528996246393834" />
-      <entry key="M30" value="37.17045663188109" />
-      <entry key="H1" value="58.549107523392614" />
-      <entry key="H2" value="87.64626907323179" />
-      <entry key="H4" value="117.5530470058967" />
-      <entry key="D1" value="160.34112002596393" />
-      <entry key="W1" value="170.2545716439256" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="2.361030380106648E-175" />
+      <entry key="S5" value="1.4100698613197542E-70" />
+      <entry key="S10" value="1.1874636252626258E-35" />
+      <entry key="S30" value="2.2817065617035176E-12" />
+      <entry key="S60" value="1.5424902689252367E-6" />
+      <entry key="M2" value="0.0016539794741472944" />
+      <entry key="M5" value="0.24767146952629776" />
+      <entry key="M10" value="2.3408184092452884" />
+      <entry key="M15" value="5.954241368024783" />
+      <entry key="M30" value="19.349924016679314" />
+      <entry key="H1" value="45.66167116710514" />
+      <entry key="H2" value="85.88001097445643" />
+      <entry key="H4" value="131.23363963299707" />
+      <entry key="D1" value="203.08067486401112" />
+      <entry key="W1" value="220.83320855104074" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0002735325229966" />
-      <entry key="S2" value="1.1286307486105007" />
-      <entry key="S5" value="1.4617839909767059" />
-      <entry key="S10" value="1.8732919126770278" />
-      <entry key="S30" value="3.306979678201739" />
-      <entry key="S60" value="5.5169726494117555" />
-      <entry key="M2" value="9.305551800328649" />
-      <entry key="M5" value="18.804791881646153" />
-      <entry key="M10" value="31.257994774192753" />
-      <entry key="M15" value="39.58768416241383" />
-      <entry key="M30" value="53.797698993609295" />
-      <entry key="H1" value="67.15833738228078" />
-      <entry key="H2" value="78.01149011366515" />
-      <entry key="H4" value="85.42360608192838" />
-      <entry key="D1" value="93.20784170463666" />
-      <entry key="W1" value="94.7383426893517" />
+      <entry key="MS100" value="1.0000000000002212" />
+      <entry key="MS500" value="1.0029493636052877" />
+      <entry key="S2" value="1.2810290829562203" />
+      <entry key="S5" value="1.8553884700359975" />
+      <entry key="S10" value="2.292244571707002" />
+      <entry key="S30" value="2.7242797666950205" />
+      <entry key="S60" value="2.8563886009986605" />
+      <entry key="M2" value="2.9280099116888794" />
+      <entry key="M5" value="3.498503356434234" />
+      <entry key="M10" value="8.904607746989488" />
+      <entry key="M15" value="17.985981598855087" />
+      <entry key="M30" value="46.71680344684753" />
+      <entry key="H1" value="87.94684323959618" />
+      <entry key="H2" value="129.92765952848532" />
+      <entry key="H4" value="162.3834053253416" />
+      <entry key="D1" value="199.19664080198686" />
+      <entry key="W1" value="206.70796811440607" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.02033346649128021" />
-      <entry key="MS500" value="0.4588700005374694" />
-      <entry key="S2" value="0.9071512261784554" />
-      <entry key="S5" value="1.3128421066218066" />
-      <entry key="S10" value="1.7528692528639447" />
-      <entry key="S30" value="3.422912928661171" />
-      <entry key="S60" value="6.557393081456337" />
-      <entry key="M2" value="12.425064278160495" />
-      <entry key="M5" value="27.157660516553086" />
-      <entry key="M10" value="47.27550056956682" />
-      <entry key="M15" value="62.029210871881716" />
-      <entry key="M30" value="90.90503926475438" />
-      <entry key="H1" value="125.66609580789685" />
-      <entry key="H2" value="165.63275376532812" />
-      <entry key="H4" value="202.96255258903926" />
-      <entry key="D1" value="253.5463135954178" />
-      <entry key="W1" value="264.99252735197075" />
+      <entry key="MS100" value="0.017701310707746852" />
+      <entry key="MS500" value="0.44637062125918375" />
+      <entry key="S2" value="0.9519039181162375" />
+      <entry key="S5" value="1.582474449163161" />
+      <entry key="S10" value="2.103493897852094" />
+      <entry key="S30" value="2.6444745881658216" />
+      <entry key="S60" value="2.8139348749616926" />
+      <entry key="M2" value="2.9077279007213392" />
+      <entry key="M5" value="3.7327519287764632" />
+      <entry key="M10" value="11.21711277913503" />
+      <entry key="M15" value="23.897092104633096" />
+      <entry key="M30" value="66.00662306588846" />
+      <entry key="H1" value="133.55077561164245" />
+      <entry key="H2" value="215.76445436416213" />
+      <entry key="H4" value="293.58972439141985" />
+      <entry key="D1" value="402.27164457974254" />
+      <entry key="W1" value="427.54033316663106" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -134,10 +199,11 @@
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/New_PC_23/IdeaProjects/-/src/Practice7/exception",
+    "last_opened_file_path": "C:/Users/New_PC_23/IdeaProjects/-/src/practice8",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
@@ -146,12 +212,16 @@
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "onboarding.tips.debug.path": "C:/Users/New_PC_23/IdeaProjects/untitled/src/Main.java",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "terminal"
+    "settings.editor.selected.configurable": "preferences.pluginManager"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\New_PC_23\IdeaProjects\-\src\practice8" />
       <recent name="C:\Users\New_PC_23\IdeaProjects\-\src\Practice7\exception" />
       <recent name="C:\Users\New_PC_23\IdeaProjects\-\src\practice6\ca" />
       <recent name="C:\Users\New_PC_23\IdeaProjects\-\src\practice6" />
@@ -163,7 +233,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
       </set>
     </attachedChunks>
   </component>
@@ -186,6 +256,7 @@
     <MESSAGE value="переделал 4 практическую работу" />
     <MESSAGE value="выполнил 5 практическую работу" />
     <MESSAGE value="выполнил 6 практическую работу" />
-    <option name="LAST_COMMIT_MESSAGE" value="выполнил 6 практическую работу" />
+    <MESSAGE value="выполнил 7 практическую работу" />
+    <option name="LAST_COMMIT_MESSAGE" value="выполнил 7 практическую работу" />
   </component>
 </project>
